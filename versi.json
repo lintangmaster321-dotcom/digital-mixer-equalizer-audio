@@ -1,6 +1,60 @@
-{
-  "versionCode": 8,
-  "versionName": "2.5",
-  "catatan": "Peredam dengung (anti-feedback), cek pembaruan aplikasi, harmoni otomatis, masa percobaan 24 jam, dan perbaikan lainnya.",
-  "unduh": "https://github.com/lintangmaster321-dotcom/digital-mixer-equalizer-audio/raw/main/digital-mixer-eq-lintang-audio.apk"
-}
+# Digital Mixer EQ Lintang Audio
+
+Aplikasi Android untuk **equalizer musik** dan **mixer mikrofon** (karaoke, live, siaran), buatan Lintang Audio. Mendukung pembaca layar (TalkBack dan sejenisnya) dan dua bahasa (Indonesia dan Inggris).
+
+## Unduh
+
+**[Unduh APK terbaru](https://github.com/lintangmaster321-dotcom/digital-mixer-equalizer-audio/raw/main/digital-mixer-eq-lintang-audio.apk)**
+
+Syarat: Android 7.0 ke atas.
+
+## Cara memasang
+
+1. Unduh APK lewat tautan di atas.
+2. Buka file yang terunduh. Jika diminta, izinkan "pasang aplikasi dari sumber ini".
+3. Tekan Pasang, lalu buka aplikasinya. Pertama kali dibuka, ada tawaran panduan singkat.
+
+## Cara memperbarui
+
+Pasang APK baru **di atas yang lama**. Jangan dicopot, supaya setelan Anda tidak hilang. Aplikasi juga bisa memberi tahu ada versi baru lewat menu ⋮ > "Cek pembaruan aplikasi".
+
+## Fitur
+
+### Equalizer
+- Equalizer grafik 5 sampai 32 band, dengan preset bawaan dan preset buatan sendiri
+- Menyimpan dan memanggil preset, memilih bagian yang disimpan
+- Efek untuk aplikasi lain (YouTube, pemutar musik) lewat Audio Global
+- Subwoofer, spektrum suara, kompresor, limiter, parametrik, audio 8D (sebagian Pro)
+
+### Mixer mikrofon
+- Channel strip: gain, bass, mid, high, kompresor, balance
+- 99 efek DSP (reverb, echo, dan lainnya) dan Echo Lintang
+- Harmoni vokal otomatis yang mengikuti nada lagu, dengan saklar cepat ON/OFF
+- Noise gate dan peredam dengung (anti-feedback)
+- Preset suara siap pakai: Karaoke, Siaran/podcast, Live, Dangdut
+- Kanal musik, mode panggung, setelan tersimpan, pilihan keluaran suara
+- Perekam suara karaoke
+
+### Lainnya
+- Cadangan dan pemulihan semua setelan
+- Panduan di dalam aplikasi
+- Pengecekan pembaruan
+
+## Gratis dan Pro
+
+Pemasang baru mendapat **masa percobaan 2 hari** dengan semua fitur terbuka. Setelah itu aplikasi tetap bisa dipakai:
+
+- **Gratis:** equalizer 5 dan 10 band, Mixer dasar (mikrofon, volume, strip kanal, echo, 10 efek dasar, kanal musik), panduan, cadangan setelan.
+- **Pro:** harmoni vokal, peredam dengung, noise gate, preset suara, efek penuh, perekam, equalizer 15 band ke atas, dan fitur audio lanjutan.
+
+Kode Pro berlaku di 1 HP dan tersedia untuk 1 minggu, 1 bulan, 1 tahun, atau selamanya. Untuk meminta kode, buka ⋮ > Fitur Pro di aplikasi, atau hubungi lewat WhatsApp.
+
+## Tips pemakaian Mixer
+
+- Pakai headphone berkabel atau speaker berkabel untuk jeda suara paling kecil. Bluetooth selalu menambah jeda.
+- Jika memakai speaker dan terdengar dengung "wiiing", nyalakan Peredam Dengung dan jauhkan mikrofon dari speaker.
+- Suara pembaca layar mengikuti jalur audio sistem HP dan tidak bisa dipisahkan oleh aplikasi. Untuk memisahkannya, pakai soundcard eksternal atau keluaran Bluetooth terpisah.
+
+## Kontak
+
+WhatsApp Lintang Audio Official: **0877-5420-6649**
