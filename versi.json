@@ -1,6 +1,6 @@
 {
-  "versionCode": 11,
-  "versionName": "2.8",
-  "catatan": "Pustaka audio Oboe diperbarui ke 1.11.0 (perbaikan latensi dan kestabilan), menu Info latensi.",
+  "versionCode": 12,
+  "versionName": "3.0",
+  "catatan": "Delay jauh lebih kecil (Oboe 1.11.0, Info latensi), panel melayang di atas aplikasi lain, nada musik di rekaman bisa disamakan, perapian kode, dan daftar harga Fitur Pro.",
   "unduh": "https://github.com/lintangmaster321-dotcom/digital-mixer-equalizer-audio/raw/main/digital-mixer-eq-lintang-audio.apk"
 }
