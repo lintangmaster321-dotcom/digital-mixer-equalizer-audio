@@ -1,6 +1,6 @@
 {
-  "versionCode": 13,
-  "versionName": "3.1",
-  "catatan": "Delay jauh lebih kecil (Info latensi), panel melayang di atas aplikasi lain, Pemutar baru untuk karaoke (nada di rekaman sama dengan yang didengar), masa percobaan 24 jam, daftar harga dan cara bayar lewat GoPay di layar Fitur Pro. Fitur suara baru: Jernihkan vokal, Efek lebih tipis & manis, Lebar vokal, De-esser, dan pintasan cari lagu di YouTube, YT Music, Spotify atau YMusic.",
+  "versionCode": 14,
+  "versionName": "3.2",
+  "catatan": "Fitur baru: Gema menyingkir saat bernyanyi, Mic dekat (kurangi gemuruh), Penebal vokal, Mode ringan untuk HP lemah, Panduan awal untuk pengguna baru, cara bayar lewat GoPay di layar Fitur Pro, dan setelan Jernihkan vokal, Efek tipis, Lebar vokal, De-esser kini ikut tersimpan di preset.",
   "unduh": "https://github.com/lintangmaster321-dotcom/digital-mixer-equalizer-audio/raw/main/digital-mixer-eq-lintang-audio.apk"
 }
